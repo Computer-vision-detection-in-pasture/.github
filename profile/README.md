@@ -28,3 +28,4 @@ resultado foi positiva para algumas imagens.
 Entretanto o nível de confiança atribuído às
 detecções corretas foi baixo, devido ao conjunto limitado de imagens classificadas.
 
+## Modelos gerados
