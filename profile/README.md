@@ -1,8 +1,30 @@
 # Análise de imagens de pastagens degradadas para identificação de elementos ambientais
 
-O agronegócio é um dos setores que mais gera empregos e alimentos, e contribui para a produção de alimentos através de bovinos. Sendo que, 95% dos bovinos se alimentam de pastagens e o aumento de degradação de pastagens prejudica no fornecimento de alimento para o gado.
+As pastagens ocupam grandes áreas no Brasil e no mundo. Elas podem ser consideradas a
+principal fonte de alimentação do gado. Porém, grande parte destas áreas estão com indícios
+de degradação, que consiste na queda acentuada e contínua da produtividade da pastagem, no
+decorrer do tempo. 
 
-A degradação pode ser definida como: a queda acentuada e contínua da produtividade da pastagem, no decorrer do tempo (DIAS FILHO, 2017). Nesse sentido, existem ações que resultam nessa degradação dentre elas estão:
-- Mau manejo do pastejo.
-- Falta de reposição de nutrientes nos solos.
-- Surgimento de plantas daninhas.
+Além disso, ocorre um aumento excessivo do percentual de plantas
+daninhas, que ocasiona a diminuição ou inviabilização temporária da capacidade produtiva do
+pasto. Isto acontece por conta da competição pelas plantas daninhas no capim e nas
+leguminosas forrageiras. 
+
+Para evitar a degradação da pastagem, o manejo preventivo é a
+forma mais eficaz, e para isso, é necessário fazer o controle rotineiro da taxa de lotação
+(número de animais por área de pasto), analisar anualmente o solo, fazer a manutenção
+periódica da sua fertilidade e controlar as plantas daninhas e insetos-praga. 
+
+Dentro deste
+contexto, este trabalho desenvolveu um aprendizado de máquina com a arquitetura e o modelo
+do YOLO, com o objetivo de reconhecer os elementos ambientais em pastagens, para fornecer
+maior controle do nível de degradação, e assim, realizar de forma mais assertiva o manejo de
+plantas daninhas e a reposição de nutrientes do solo. 
+
+Para avaliar o resultado, foram feitos acompanhamentos com um
+especialista da área a fim de verificar se as detecções estavam corretas, onde a análise do
+resultado foi positiva para algumas imagens. 
+
+Entretanto o nível de confiança atribuído às
+detecções corretas foi baixo, devido ao conjunto limitado de imagens classificadas.
+
