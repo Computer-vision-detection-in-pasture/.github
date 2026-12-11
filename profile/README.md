@@ -34,7 +34,7 @@ As imagens foram adquiridas através da parceria com o Laboratório de Processam
 
 Sendo que elas tem as seguintes caracteristicas:
 - Número total de 2042 imagens.
-- 50 metros de altura.
+- Capturadas a 50 metros de altura.
 - Capturadas pelos drones: Anafis (Parrot), Phantom 4 e Mavic 3 (DJI).
 - Capturadas no ano de 2022.
 
