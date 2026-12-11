@@ -28,4 +28,20 @@ resultado foi positiva para algumas imagens.
 Entretanto o nível de confiança atribuído às
 detecções corretas foi baixo, devido ao conjunto limitado de imagens classificadas.
 
-## Modelos gerados
+## Aquisição das imagens
+
+As imagens foram adquiridas através da parceria com o Laboratório de Processamento de Imagens e Geoprocessamento [(LAPIG)](https://lapig.iesa.ufg.br/).
+
+Sendo que elas tem as seguintes caracteristicas:
+- Número total de 2042 imagens.
+- 50 metros de altura.
+- Capturadas pelos drones: Anafis (Parrot), Phantom 4 e Mavic 3 (DJI).
+- Capturadas no ano de 2022.
+
+<img width="312" height="483" alt="image" src="https://github.com/user-attachments/assets/89c6fdd9-9d19-4195-ad99-3562d2d631eb" />
+
+
+# Visão Geral
+
+<img width="630" height="244" alt="image" src="https://github.com/user-attachments/assets/730b493f-eb63-4a9c-8cdb-b1dc0c7f678e" />
+
