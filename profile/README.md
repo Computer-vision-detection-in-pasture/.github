@@ -111,7 +111,7 @@ No geral, os resultados foram parcialmente satisfatórios onde:
 
 <img width="4608" height="3456" alt="0d4113a4-5bd6b856-P7100761" src="https://github.com/user-attachments/assets/38260e34-063d-47d7-ac38-bbcb45853ade" />
 
-> Imagem após rodar a predição do modelo 20.
+> Imagem após rodar a predição do modelo 20. Tamanho da imagem: 4.608 x 3.456 pixels.
 > Fonte: o autor.
 
 # Considerações finais
