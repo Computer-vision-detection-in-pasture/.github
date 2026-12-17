@@ -90,14 +90,24 @@ Para o modelo final, foram aplicadas técnicas de data_augmentation fornecidos p
 
 <img width="690" height="214" alt="image" src="https://github.com/user-attachments/assets/28d7fbbb-9108-455e-aa03-7f56d9618157" />
 
+> Informações sobre as configurações aplicadas.
+> Fonte: o autor.
+
+<img width="352" height="111" alt="image" src="https://github.com/user-attachments/assets/5ff3ee08-c397-4c9e-a671-e7d0eddfb79a" />
+
+> Informações sobre as configurações de treinamento e validação dos modelos 19 e 20.
 > Fonte: o autor.
 
 Com todas as adequações aplicadas, o modelo final apresentou um melhor resultado com relação a distinção da própria classe e ao fundo.
 
 <img width="612" height="513" alt="image" src="https://github.com/user-attachments/assets/0d3ce189-7263-4a32-9741-b89cbe150113" />
 
+> Matriz de confusão do modelo 20.
 > Fonte: o autor.
 
+No geral, os resultados foram parcialmente satisfatórios onde:
+- Várias folhas largadas marcadas corretamente, porém com um nível de confiança baixo.
+- Marcações de objetos nos cantos.
 
 
 
