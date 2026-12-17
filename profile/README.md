@@ -67,14 +67,13 @@ Para realizar as marcações nas imagens foi utilizada a ferramenta [Label Studi
 
 # Modelos gerados
 
-Ao longo do treinamento dos modelos foram adaptadas as quantidades de classes e tipos de classificação, pois estavam gerando confusões com relação as detecções pois as classes representavam um tipo e um tamanho ao mesmo tempo. Nesse sentido, as sequintes adequações foram aplicadas:
+Ao longo do treinamento dos modelos foram adaptadas as quantidades de classes e tipos de classificação, pois estavam gerando confusões com relação as detecções, onde as classes representavam a carascterística de tipo e tamanho ao mesmo tempo. Nesse sentido, as seguintes adequações foram aplicadas:
 
 **Remoção de classes:** 
 - **Pasto -** Elemento de maior predominância nas imagens.
 - **Navalhão -** Removida pois tinham outra planta mais predominante capim-capeta.
-- **Arbusto pequeno -** Removida pois tinha pouca quantidade, e gerava confusão no modelo por definir proporção e ser do tipo folha larga ou estreita ao mesmo tempo.
-- **Arbusto grande -** Removida pois tinha pouca quantidade, e gerava confusão no modelo por definir proporção e ser do tipo folha larga ou estreita ao mesmo tempo.
-
+- **Arbusto pequeno -** Removida pois tinha pouca quantidade de classificações, e gerava confusão no modelo por definir proporção e tipo de folha ao mesmo tempo.
+- **Arbusto grande -** Removida pois tinha pouca quantidade de classificações, e gerava confusão no modelo por definir proporção e tipo de folha ao mesmo tempo.
 **Aumento da base de dados**
 - Para melhorar os modelos foram feitos cortes nas classificações com 30px de bordas.
 
