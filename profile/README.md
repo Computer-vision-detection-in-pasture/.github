@@ -59,7 +59,7 @@ Para realizar as marcações nas imagens foi utilizada a ferramenta [Label Studi
   
 <img width="803" height="379" alt="image" src="https://github.com/user-attachments/assets/23565492-f117-4844-859a-4691af392911" />
 
-# Modelos
+# Modelos gerados
 
 Ao longo do treinamento dos modelos foram adaptadas as quantidades de classes e tipos de classificação, pois estavam gerando confusões com relação as detecções pois as classes representavam um tipo e um tamanho ao mesmo tempo. Nesse sentido, as sequintes adequações foram aplicadas:
 
@@ -77,3 +77,17 @@ Ao longo do treinamento dos modelos foram adaptadas as quantidades de classes e 
 
 > [!IMPORTANT]
 > Todas as decisões tomadas para as adequações foram aplicadas após analisar os resultados obtidos em cada modelo.
+
+# Modelo final
+
+Para o modelo final, foram aplicadas técnicas de data_augmentation fornecidos pelo próprio YOLO.
+
+<img width="690" height="214" alt="image" src="https://github.com/user-attachments/assets/28d7fbbb-9108-455e-aa03-7f56d9618157" />
+
+Com todas as adequações aplicadas, o modelo final apresentou um melhor resultado com relação a distinção da própria classe e ao fundo.
+
+<img width="612" height="513" alt="image" src="https://github.com/user-attachments/assets/0d3ce189-7263-4a32-9741-b89cbe150113" />
+
+
+
+
