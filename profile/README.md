@@ -109,5 +109,21 @@ No geral, os resultados foram parcialmente satisfatórios onde:
 - Várias folhas largadas marcadas corretamente, porém com um nível de confiança baixo.
 - Marcações de objetos nos cantos.
 
+<img width="4608" height="3456" alt="0d4113a4-5bd6b856-P7100761" src="https://github.com/user-attachments/assets/38260e34-063d-47d7-ac38-bbcb45853ade" />
+
+> Imagem após rodar a predição do modelo 20.
+> Fonte: o autor.
+
+# Considerações finais
+
+Adaptações foram feitas na base de dados, para obter o melhor resultado, mas:
+- A quantidade de imagens por classe não foi suficiente.
+- Dificuldade na classificação dos elementos ambientais devido a distância longa das imagens.
+
+Para obter melhores resultados seria necessário ter:
+- Obter um conjunto de dados maior.
+_ Com captura de imagens mais próximas do solo.
+
+
 
 
