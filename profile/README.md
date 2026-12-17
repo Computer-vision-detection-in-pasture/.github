@@ -40,6 +40,8 @@ Sendo que elas tem as seguintes caracteristicas:
 
 <img width="312" height="483" alt="image" src="https://github.com/user-attachments/assets/89c6fdd9-9d19-4195-ad99-3562d2d631eb" />
 
+> Fonte: o autor.
+
 # Classificação das imagens
 
 Para realizar as marcações nas imagens foi utilizada a ferramenta [Label Studio](https://labelstud.io/guide), na qual permitiu realizar marcações de maneira simultanêa com pessoas de localizações diferentes.
@@ -47,6 +49,8 @@ Para realizar as marcações nas imagens foi utilizada a ferramenta [Label Studi
 # Visão Geral
 
 <img width="630" height="244" alt="image" src="https://github.com/user-attachments/assets/730b493f-eb63-4a9c-8cdb-b1dc0c7f678e" />
+
+> Fonte: o autor.
 
 # Classes iniciais
 
@@ -58,6 +62,8 @@ Para realizar as marcações nas imagens foi utilizada a ferramenta [Label Studi
 - Navalhão.
   
 <img width="803" height="379" alt="image" src="https://github.com/user-attachments/assets/23565492-f117-4844-859a-4691af392911" />
+
+> Fonte: o autor.
 
 # Modelos gerados
 
@@ -84,9 +90,13 @@ Para o modelo final, foram aplicadas técnicas de data_augmentation fornecidos p
 
 <img width="690" height="214" alt="image" src="https://github.com/user-attachments/assets/28d7fbbb-9108-455e-aa03-7f56d9618157" />
 
+> Fonte: o autor.
+
 Com todas as adequações aplicadas, o modelo final apresentou um melhor resultado com relação a distinção da própria classe e ao fundo.
 
 <img width="612" height="513" alt="image" src="https://github.com/user-attachments/assets/0d3ce189-7263-4a32-9741-b89cbe150113" />
+
+> Fonte: o autor.
 
 
 
