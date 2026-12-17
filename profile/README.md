@@ -74,6 +74,7 @@ Ao longo do treinamento dos modelos foram adaptadas as quantidades de classes e 
 - **Navalhão -** Removida pois tinham outra planta mais predominante capim-capeta.
 - **Arbusto pequeno -** Removida pois tinha pouca quantidade de classificações, e gerava confusão no modelo por definir proporção e tipo de folha ao mesmo tempo.
 - **Arbusto grande -** Removida pois tinha pouca quantidade de classificações, e gerava confusão no modelo por definir proporção e tipo de folha ao mesmo tempo.
+
 **Aumento da base de dados**
 - Para melhorar os modelos foram feitos cortes nas classificações com 30px de bordas.
 
