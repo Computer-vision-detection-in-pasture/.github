@@ -105,8 +105,8 @@ Com todas as adequações aplicadas, o modelo final apresentou um melhor resulta
 > Fonte: o autor.
 
 No geral, os resultados foram parcialmente satisfatórios onde:
-- Várias folhas largadas marcadas corretamente, porém com um nível de confiança baixo.
-- Marcações de objetos nos cantos.
+- Várias folhas largadas foram marcadas corretamente, porém com um nível de confiança baixo.
+- Marcações de elementos ambientaias incorretos nos cantos.
 
 <img width="4608" height="3456" alt="0d4113a4-5bd6b856-P7100761" src="https://github.com/user-attachments/assets/38260e34-063d-47d7-ac38-bbcb45853ade" />
 
