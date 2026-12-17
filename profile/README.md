@@ -121,8 +121,7 @@ Adaptações foram feitas na base de dados, para obter o melhor resultado, mas:
 - Dificuldade na classificação dos elementos ambientais devido a distância longa das imagens.
 
 Para obter melhores resultados seria necessário ter:
-- Obter um conjunto de dados maior.
-_ Com captura de imagens mais próximas do solo.
+- Obter um conjunto de dados maior. Com captura de imagens mais próximas do solo.
 
 
 
