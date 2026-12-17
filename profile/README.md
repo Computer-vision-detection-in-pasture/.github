@@ -40,8 +40,23 @@ Sendo que elas tem as seguintes caracteristicas:
 
 <img width="312" height="483" alt="image" src="https://github.com/user-attachments/assets/89c6fdd9-9d19-4195-ad99-3562d2d631eb" />
 
+# Classificação das imagens
+
+Para realizar as marcações nas imagens foi utilizada a ferramenta [Label Studio](https://labelstud.io/guide), na qual permitiu realizar marcações de maneira simultanêa com pessoas de localizações diferentes.
 
 # Visão Geral
 
 <img width="630" height="244" alt="image" src="https://github.com/user-attachments/assets/730b493f-eb63-4a9c-8cdb-b1dc0c7f678e" />
+
+# Classes iniciais
+
+- Folhas estreitas.
+- Folhas largas.
+- Arbusto pequeno.
+- Arbusto grande.
+- Pasto.
+- Navalhão.
+  
+<img width="803" height="379" alt="image" src="https://github.com/user-attachments/assets/23565492-f117-4844-859a-4691af392911" />
+
 
