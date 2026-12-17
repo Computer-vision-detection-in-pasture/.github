@@ -76,10 +76,18 @@ Ao longo do treinamento dos modelos foram adaptadas as quantidades de classes e 
 - **Arbusto grande -** Removida pois tinha pouca quantidade de classificações, e gerava confusão no modelo por definir proporção e tipo de folha ao mesmo tempo.
 
 **Aumento da base de dados**
-- Para melhorar os modelos foram feitos cortes nas classificações com 30px de bordas.
+- Para melhorar os modelos, foram feitos cortes nas classificações com 30px de bordas.
+  
+<img width="170" height="172" alt="image" src="https://github.com/user-attachments/assets/5f4c7afe-87c6-468d-ad46-521ecc7c6d2c" />
+
+> Fonte: o autor.
 
 **Inclusão de imagens de fundo**
 - Para melhorar a confusão com relação ao fundo, foram colocadas imagens de solo exposto e cupim sem marcações.
+
+<img width="124" height="237" alt="image" src="https://github.com/user-attachments/assets/15768ee9-dcd8-4985-8d3d-c829de0a9587" />
+
+> Fonte: o autor.
 
 > [!IMPORTANT]
 > Todas as decisões tomadas para as adequações foram aplicadas após analisar os resultados obtidos em cada modelo.
